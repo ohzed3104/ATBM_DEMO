@@ -1,0 +1,7 @@
+body { margin: 0; background: #eef4f3; color: #152f32; font-family: system-ui, sans-serif; }
+main { max-width: 38rem; margin: 12vh auto 0; padding: 2rem; background: white; border: 1px solid #cbdcdb; border-radius: 1rem; }
+h1 { margin-top: 0; font-size: 1.65rem; }
+h2 { overflow-wrap: anywhere; }
+button { padding: .7rem 1rem; border: 0; border-radius: .5rem; background: #17645e; color: white; font: inherit; cursor: pointer; }
+button:disabled { opacity: .6; cursor: wait; }
+@media (max-width: 44rem) { main { margin: 2rem 1rem; } }

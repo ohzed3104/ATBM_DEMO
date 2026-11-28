@@ -1,0 +1,7 @@
+.env
+**/target/
+**/build/
+**/.gradle/
+local.properties
+demo-tls/
+android/app/src/debug/res/raw/demo_ca.crt

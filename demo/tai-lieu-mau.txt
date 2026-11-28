@@ -1,0 +1,3 @@
+KHO TAI LIEU KMA
+Tai lieu mau cho buoi bao ve do an an toan bao mat.
+Dung tep nay de doi chieu SHA-256 sau khi tai xuong.
